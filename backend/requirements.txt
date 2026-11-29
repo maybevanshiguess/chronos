@@ -1,0 +1,6 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+
+# Optional upgrade (free tier available from Google AI Studio):
+# pip install google-generativeai==0.8.3   # only if you set GEMINI_API_KEY in .env
